@@ -4,6 +4,6 @@ upload_channels:
 build_env_vars:
   ANACONDA_ROCKET_ENABLE_PY314 : yes
 
-channels:
-  - main
-  - sfe1ed40
+# channels:
+  # - main
+  # - sfe1ed40
